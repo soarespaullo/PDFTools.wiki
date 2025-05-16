@@ -4,7 +4,7 @@ Esse erro ocorre porque o usuário atual não tem permissão para escrever na pa
 Se você estiver usando um virtualenv, certifique-se de que está ativado:
 
 ```
-source /var/www/pdfWeb/venv/bin/activate
+source /var/www/PDFTools/venv/bin/activate
 ```
 
 Depois disso, tente instalar novamente:
@@ -26,14 +26,14 @@ Isso muda o dono da pasta para o usuário atual (assumindo que está logado com 
 
 ## ✅ 3. Evite usar sudo com ambientes virtuais
 
-Não use `sudo pip install dentro do virtualenv`, pois isso quebra permissões e isola mal os pacotes. Só use sudo fora do virtualenv e com cuidado.
+Não use `sudo pip install dentro do virtualenv`, pois isso quebra permissões e isola mal os pacotes. Só use sudo fora do `virtualenv` e com cuidado.
 
 ## ✅ 4. Como último recurso: recrie o venv
 
 ```
-rm -rf /var/www/pdfWeb/venv
-python3 -m venv /var/www/pdfWeb/venv
-source /var/www/pdfWeb/venv/bin/activate
+rm -rf /var/www/PDFTools/venv
+python3 -m venv /var/www/PDFTools/venv
+source /var/www/PDFTools/venv/bin/activate
 pip install -r requirements.txt
 ```
 Se nada funcionar, pode ser mais fácil recriar o ambiente virtual com as permissões corretas:
