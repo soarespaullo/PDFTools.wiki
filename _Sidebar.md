@@ -10,6 +10,6 @@
 
 ## 🔗 Externos
 
-- [🌐 Site oficial](https://pdftools.com)
-- [💬 Telegram](https://t.me/seucanal)
-- [📦 Repositório](https://github.com/seuusuario/seurepo)
+- [🌐 Site oficial](https://github.com/soarespaullo/PDFTools)
+- [💬 Telegram](https://t.me/soarespaullo)
+- [📦 Repositório](https://github.com/soarespaullo/PDFTools)
