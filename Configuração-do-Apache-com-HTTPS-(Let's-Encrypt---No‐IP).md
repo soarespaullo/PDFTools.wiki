@@ -80,7 +80,8 @@ Se mostrar `Syntax OK`, então:
 sudo systemctl restart apache2
 ```
 
-🔎 Verificar
+## 🔎 Verificar
+
 Acesse:
 
 ✅ `http://meusite.com` → deve redirecionar para HTTPS
