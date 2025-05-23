@@ -38,7 +38,7 @@
 </IfModule>
 ```
 
-✅** IMPORTANTE:** o nome `PDFToolsSSL` em `WSGIDaemonProcess` e `WSGIProcessGroup` deve ser diferente do nome usado em qualquer outro `VirtualHost`. Isso resolve o erro de **“nome duplicado”**.
+✅ **IMPORTANTE:** o nome `PDFToolsSSL` em `WSGIDaemonProcess` e `WSGIProcessGroup` deve ser diferente do nome usado em qualquer outro `VirtualHost`. Isso resolve o erro de **“nome duplicado”**.
 
 ## 🔧 Como aplicar
 
