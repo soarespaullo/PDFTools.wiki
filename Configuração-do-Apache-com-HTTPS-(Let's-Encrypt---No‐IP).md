@@ -50,6 +50,8 @@
 
 - `/etc/apache2/sites-available/PDFTools-ssl.conf`
 
+🔐 Habilitando HTTPS com Let's Encrypt
+
 2. Desative qualquer configuração anterior com nome repetido:
 
 ```bash
@@ -62,12 +64,15 @@ sudo a2dissite default-ssl.conf
 sudo a2ensite PDFTools.conf
 sudo a2ensite PDFTools-ssl.conf
 ```
+## 🛠️ Preparando o Ambiente
+
 4. Habilite os módulos necessários (caso ainda não tenha):
 
 ```bash
 sudo a2enmod ssl
 sudo a2enmod wsgi
 ```
+## 🧪 Testando o Servidor Apache
 
 5. Teste a configuração:
 
