@@ -1,3 +1,5 @@
+## 📁 Arquivos de VirtualHost
+
 ✅ 1. Arquivo: `/etc/apache2/sites-available/PDFTools.conf` (HTTP – porta 80)
 
 ```apache
