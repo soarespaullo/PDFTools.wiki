@@ -50,7 +50,7 @@
 
 - `/etc/apache2/sites-available/PDFTools-ssl.conf`
 
-🔐 Habilitando HTTPS com Let's Encrypt
+## 📂 Configuração do Apache
 
 2. Desative qualquer configuração anterior com nome repetido:
 
