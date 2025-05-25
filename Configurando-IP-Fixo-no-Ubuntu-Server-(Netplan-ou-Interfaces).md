@@ -1,5 +1,13 @@
 Para definir um **IP fixo (estático) no Ubuntu Server via terminal**, o método depende da versão do Ubuntu e se ele usa o **Netplan** (Ubuntu 18.04+, padrão) ou o `/etc/network/interfaces` (versões mais antigas ou personalizadas).
 
+## 🔍 Como saber se o sistema usa Netplan?
+
+```bash
+ls /etc/netplan/
+```
+Se houver arquivos `.yaml`, o sistema usa **Netplan**. Caso contrário, pode estar usando o método antigo via `/etc/network/interfaces`.
+
+
 ## 🛠️ Passos para Ubuntu Server com Netplan (18.04+)
 
 1. **Liste o nome da interface de rede:**
@@ -60,13 +68,6 @@ sudo netplan try
 ```bash
 ip a | grep enp0s3
 ```
-
-## 🔍 Como saber se o sistema usa Netplan?
-
-```bash
-ls /etc/netplan/
-```
-Se houver arquivos `.yaml`, o sistema usa **Netplan**. Caso contrário, pode estar usando o método antigo via `/etc/network/interfaces`.
 
 ## 📜 Para sistemas antigos (**sem Netplan**)
 
