@@ -4,7 +4,7 @@ Se o seu servidor Ubuntu está com a hora errada, isso pode causar problemas em 
 
 ## 🕵️‍♂️ 1. Verificar o fuso horário atual
 
-Acesse seu Ubuntu Server via terminal e rode:
+**Acesse seu Ubuntu Server via terminal e rode:**
 
 ```bash
 timedatectl
@@ -21,7 +21,7 @@ System clock synchronized: yes
           RTC in local TZ: no
 ```
 
-Note o campo `Time zone` para ver qual fuso horário está configurado.
+**Note o campo `Time zone` para ver qual fuso horário está configurado.**
 
  ## 📜 2. Listar os fusos horários disponíveis
 
@@ -37,7 +37,7 @@ timedatectl list-timezones | grep Sao
 
 ## 🌎 3. Ajustar o fuso horário do servidor
 
-Escolha o fuso correto para sua região. Exemplo para São Paulo:
+**Escolha o fuso correto para sua região. Exemplo para São Paulo:**
 
 ```bash
 sudo timedatectl set-timezone America/Sao_Paulo
