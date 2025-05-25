@@ -57,9 +57,9 @@ sudo grep " 500 " /var/log/apache2/PDFTools_access.log | wc -l
 
 ## ⚠️ Dicas importantes
 
-- 🔐 Permissões: Use sudo para acessar logs em /var/log/apache2/.
+- 🔐 Permissões: Use sudo para acessar logs em `/var/log/apache2/`.
 
-- 🔄 Rotação de logs: Logs antigos podem estar compactados com .gz.
+- 🔄 Rotação de logs: Logs antigos podem estar compactados com `.gz`.
 
 - ⚙️ Configuração: Se mudar os arquivos de log, ajuste os comandos.
 
