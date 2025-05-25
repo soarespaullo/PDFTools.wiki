@@ -38,7 +38,13 @@ network:
 ```
 > Substitua `enp0s3` pelo nome da sua interface, e o IP/gateway conforme sua rede.
 
-4. **Aplicar as configurações:**
+4. **Altere as permissões para que somente o root possa ler e escrever no arquivo:**
+
+```bash
+sudo chmod 600 /etc/netplan/ip-fixo.yaml
+```
+
+5. **Aplicar as configurações:**
 
 ```bash
 sudo netplan apply
@@ -49,7 +55,7 @@ sudo netplan apply
 sudo netplan try
 ```
 
-5. **Verifique se está com IP fixo:**
+6. **Verifique se está com IP fixo:**
 
 ```bash
 ip a | grep enp0s3
