@@ -35,14 +35,14 @@ network:
     enp0s3:
       dhcp4: no
       addresses:
-        - 10.220.0.100/24
+        - 192.168.1.100/24
       nameservers:
         addresses:
           - 8.8.8.8
           - 1.1.1.1
       routes:
         - to: 0.0.0.0/0
-          via: 10.220.0.1
+          via: 192.168.1.1
 ```
 > Substitua `enp0s3` pelo nome da sua interface, e o IP/gateway conforme sua rede.
 
