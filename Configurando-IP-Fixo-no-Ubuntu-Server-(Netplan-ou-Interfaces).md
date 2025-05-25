@@ -73,3 +73,30 @@ Se houver arquivos `.yaml`, o sistema usa **Netplan**. Caso contrário, pode est
 ```bash
 ip a
 ```
+
+✅ Para sistemas antigos (sem Netplan)
+
+Se o Ubuntu usa `/etc/network/interfaces`, faça assim:
+
+1. **Edite o arquivo:**
+
+```bash
+sudo nano /etc/network/interfaces
+```
+
+2. **Exemplo de configuração:**
+
+```bash
+auto enp0s3
+iface enp0s3 inet static
+  address 192.168.1.100
+  netmask 255.255.255.0
+  gateway 192.168.1.1
+  dns-nameservers 8.8.8.8 1.1.1.1
+```
+
+3. **Reinicie o serviço de rede:**
+
+```bash
+sudo systemctl restart networking
+```
