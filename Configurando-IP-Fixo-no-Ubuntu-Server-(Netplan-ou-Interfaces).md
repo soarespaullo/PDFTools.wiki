@@ -55,7 +55,7 @@ sudo netplan apply
 sudo netplan try
 ```
 
-6. **Verifique se está com IP fixo:**
+## 🧪 Verifique se está com IP fixo
 
 ```bash
 ip a | grep enp0s3
@@ -67,12 +67,6 @@ ip a | grep enp0s3
 ls /etc/netplan/
 ```
 Se houver arquivos `.yaml`, o sistema usa **Netplan**. Caso contrário, pode estar usando o método antigo via `/etc/network/interfaces`.
-
-## 🧪 Verificar o IP atual
-
-```bash
-ip a
-```
 
 ## 📜 Para sistemas antigos (**sem Netplan**)
 
