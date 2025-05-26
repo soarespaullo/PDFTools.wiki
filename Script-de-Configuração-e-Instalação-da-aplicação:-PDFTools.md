@@ -84,11 +84,16 @@ echo "⬇️ Instalando pacotes do requirements.txt..."
 pip install --upgrade pip
 pip install -r "$REQUIREMENTS"
 
-echo "🔐 Ajustando permissões da aplicação..."
+# Cria as pastas uploads e results dentro de /var/www/PDFTools
+echo "📁 Criando pastas uploads e results em $APP_DIR..."
+mkdir -p "$APP_DIR/uploads" "$APP_DIR/results"
+
+echo "🔐 Ajustando permissões da aplicação e pastas..."
 sudo chown -R www-data:www-data "$APP_DIR"
-sudo chmod -R 755 "$APP_DIR"
+sudo chmod -R 755 "$APP_DIR/uploads" "$APP_DIR/results"
 
 echo "✅ Ambiente configurado com sucesso!"
+
 ```
 
 ## ✅ Como usar
