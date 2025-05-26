@@ -18,7 +18,7 @@ Este script oferece uma solução automatizada para configurar rapidamente o amb
 Primeiro, baixe ou crie o arquivo do script em seu servidor:
 
 ```bash
-nano PDFTools_installer.sh
+wget https://raw.githubusercontent.com/soarespaullo/PDFTools/refs/heads/main/PDFTools.sh
 ```
 
 ## 2. ⚙️ Dar Permissão de Execução ao Script
@@ -41,45 +41,45 @@ sudo ./PDFTools.sh
 
 O script exibe um menu interativo com as seguintes opções:
 
-Instalar dependências do sistema: Instala as dependências necessárias para o PDFTools e o servidor Apache.
+- **Instalar dependências do sistema:** Instala as dependências necessárias para o `PDFTools` e o servidor `Apache`.
 
-Configurar e instalar o PDFTools: Clona o repositório do PDFTools, cria o ambiente virtual, instala os pacotes Python e configura o Apache.
+- **Configurar e instalar o PDFTools:** Clona o repositório do `PDFTools`, cria o ambiente virtual, instala os pacotes `Python` e configura o `Apache`.
 
-Instalar certificado SSL: Instala o Certbot, obtém e configura o certificado SSL para o domínio e habilita a renovação automática do certificado.
+- **Instalar certificado SSL:** Instala o Certbot, obtém e configura o certificado SSL para o domínio e habilita a renovação automática do certificado.
 
-Sair: Encerra o script.
+- Sair: Encerra o script.
 
 Você pode selecionar a opção desejada digitando o número correspondente e pressionando ENTER.
 
 ## 5. ✏️ Alterar Domínio e E-mail (se necessário)
 
-No script, as variáveis `DOMINIO` e `EMAIL' estão predefinidas. Se precisar alterar:
+No script, as variáveis `DOMINIO` e `EMAIL` estão predefinidas. Se precisar alterar:
 
-- **DOMINIO**: O domínio para o qual o certificado SSL será gerado.
+- **DOMINIO**: O domínio para o qual o certificado `SSL` será gerado.
 
-- **EMAIL**: O e-mail que será utilizado para notificações do Certbot.
+- **EMAIL**: O e-mail que será utilizado para notificações do `Certbot`.
 
 Edite o script diretamente, alterando as seguintes linhas:
 
 ```bash
-DOMINIO="seu_dominio.com"  # Substitua pelo seu domínio real
+DOMINIO="dominio.com"  # Substitua pelo seu domínio real
 EMAIL="seu_email@dominio.com"  # Substitua pelo seu e-mail real
 ```
 
 ## 6. 🔄 Renovação Automática do Certificado
 
-O Certbot configurará a renovação automática do certificado SSL. O script adiciona um serviço no systemd para garantir que o certificado seja renovado automaticamente antes de expirar.
+O Certbot configurará a renovação automática do certificado `SSL`. O script adiciona um serviço no `systemd` para garantir que o certificado seja renovado automaticamente antes de expirar.
 
 ## ⚠️ Observações
 
-- O script foi projetado para funcionar em servidores Ubuntu/Debian. Se estiver usando uma distribuição diferente, algumas dependências podem precisar ser ajustadas.
+- O script foi projetado para funcionar em servidores (`Ubuntu/Debian`). Se estiver usando uma distribuição diferente, algumas dependências podem precisar ser ajustadas.
 
-- O Certbot configurará automaticamente o SSL para o domínio especificado. Certifique-se de que o domínio já esteja configurado corretamente no Apache antes de executar a opção 3 do menu.
+- O `Certbot` configurará automaticamente o `SSL` para o domínio especificado. Certifique-se de que o domínio já esteja configurado corretamente no `Apache` antes de executar a opção 3 do menu.
 
-- A opção de instalar o certificado SSL funciona com Apache. Caso esteja utilizando outro servidor web, ajustes adicionais podem ser necessários.
+- A opção de instalar o certificado `SSL` funciona com `Apache`. Caso esteja utilizando outro servidor web, ajustes adicionais podem ser necessários.
 
 ## ✅ Conclusão
 
-Este script simplifica o processo de configuração do PDFTools e a instalação do certificado SSL no Apache. Ao seguir as etapas descritas, você terá seu ambiente pronto para rodar o PDFTools com suporte a HTTPS de maneira rápida e prática.
+Este script simplifica o processo de configuração do `PDFTools` e a instalação do certificado `SSL` no `Apache`. Ao seguir as etapas descritas, você terá seu ambiente pronto para rodar o `PDFTools` com suporte a `HTTPS` de maneira rápida e prática.
 
-Se tiver algum problema, verifique as mensagens de erro fornecidas pelo script e consulte a documentação do Certbot ou do Apache para mais detalhes.
+Se tiver algum problema, verifique as mensagens de erro fornecidas pelo script e consulte a documentação do `Certbot` ou do `Apache` para mais detalhes.
