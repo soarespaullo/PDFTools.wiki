@@ -71,8 +71,21 @@ chmod +x instalar_dependencias.sh
 #!/bin/bash
 
 APP_DIR="/var/www/PDFTools"
+REPO_URL="https://github.com/soarespaullo/PDFTools.git"
 VENV_DIR="$APP_DIR/venv"
 REQUIREMENTS="$APP_DIR/requirements.txt"
+APACHE_CONF_SRC="$APP_DIR/PDFTools.conf"
+APACHE_CONF_DST="/etc/apache2/sites-available/PDFTools.conf"
+
+# Verifica se a pasta do app existe, se não, faz o clone do repo
+if [ ! -d "$APP_DIR" ]; then
+  echo "📥 Pasta $APP_DIR não encontrada. Clonando repositório..."
+  sudo git clone "$REPO_URL" "$APP_DIR"
+fi
+
+# Cria as pastas uploads e results se não existirem
+echo "📁 Criando pastas uploads e results em $APP_DIR (se não existirem)..."
+sudo mkdir -p "$APP_DIR/uploads" "$APP_DIR/results"
 
 echo "📦 Criando ambiente virtual em $VENV_DIR..."
 python3 -m venv "$VENV_DIR"
@@ -80,20 +93,36 @@ python3 -m venv "$VENV_DIR"
 echo "🐍 Ativando o ambiente virtual..."
 source "$VENV_DIR/bin/activate"
 
-echo "⬇️ Instalando pacotes do requirements.txt..."
-pip install --upgrade pip
-pip install -r "$REQUIREMENTS"
+# Verifica se o requirements.txt existe antes de instalar
+if [ -f "$REQUIREMENTS" ]; then
+  echo "⬇️ Instalando pacotes do requirements.txt..."
+  pip install --upgrade pip
+  pip install -r "$REQUIREMENTS"
+else
+  echo "⚠️ Arquivo requirements.txt não encontrado em $REQUIREMENTS. Abortando instalação de pacotes."
+  exit 1
+fi
 
-# Cria as pastas uploads e results dentro de /var/www/PDFTools
-echo "📁 Criando pastas uploads e results em $APP_DIR..."
-mkdir -p "$APP_DIR/uploads" "$APP_DIR/results"
-
-echo "🔐 Ajustando permissões da aplicação e pastas..."
+echo "🔐 Ajustando permissões da aplicação..."
 sudo chown -R www-data:www-data "$APP_DIR"
-sudo chmod -R 755 "$APP_DIR/uploads" "$APP_DIR/results"
+sudo chmod -R 755 "$APP_DIR"
 
-echo "✅ Ambiente configurado com sucesso!"
+# Copiar o arquivo de configuração Apache
+if [ -f "$APACHE_CONF_SRC" ]; then
+  echo "📄 Copiando $APACHE_CONF_SRC para $APACHE_CONF_DST..."
+  sudo cp "$APACHE_CONF_SRC" "$APACHE_CONF_DST"
+else
+  echo "⚠️ Arquivo $APACHE_CONF_SRC não encontrado. Ignorando configuração Apache."
+fi
 
+echo "🔧 Habilitando site PDFTools e desabilitando 000-default.conf..."
+sudo a2ensite PDFTools.conf
+sudo a2dissite 000-default.conf
+
+echo "🔄 Reiniciando o Apache para aplicar as mudanças..."
+sudo systemctl restart apache2
+
+echo "✅ Ambiente configurado e Apache configurado com sucesso!"
 ```
 
 ## ✅ Como usar
