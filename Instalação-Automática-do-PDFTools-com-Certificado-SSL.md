@@ -1,5 +1,3 @@
-# 📜 Passo a Passo: Uso do Script de Instalação PDFTools com Certificado SSL
-
 Este script oferece uma solução automatizada para configurar rapidamente o ambiente necessário para o `PDFTools`, incluindo a instalação das dependências do sistema, a configuração do Apache e a obtenção de um certificado `SSL` válido para o seu domínio.
 
 ## 🛠️ Pré-Requisitos
@@ -21,7 +19,7 @@ Primeiro, baixe ou crie o arquivo do script em seu servidor:
 wget https://raw.githubusercontent.com/soarespaullo/PDFTools/refs/heads/main/PDFTools.sh
 ```
 
-## 2. ⚙️ Dar Permissão de Execução ao Script
+## 2. ⚙️ Permissão de Execução ao Script
 
 Depois de salvar o arquivo, altere as permissões para garantir que o script seja executável:
 
@@ -45,9 +43,9 @@ O script exibe um menu interativo com as seguintes opções:
 
 - **Configurar e instalar o PDFTools:** Clona o repositório do `PDFTools`, cria o ambiente virtual, instala os pacotes `Python` e configura o `Apache`.
 
-- **Instalar certificado SSL:** Instala o Certbot, obtém e configura o certificado SSL para o domínio e habilita a renovação automática do certificado.
+- **Instalar certificado SSL:** Instala o Certbot, obtém e configura o certificado `SSL` para o domínio e habilita a renovação automática do certificado.
 
-- Sair: Encerra o script.
+- **Sair:** Encerra o script.
 
 Você pode selecionar a opção desejada digitando o número correspondente e pressionando ENTER.
 
