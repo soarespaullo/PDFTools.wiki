@@ -1,6 +1,6 @@
 # 📜 Passo a Passo: Uso do Script de Instalação PDFTools com Certificado SSL
 
-Este script é uma solução automatizada para instalar dependências de sistema, configurar o PDFTools, e obter e configurar um certificado SSL para seu domínio, com o servidor Apache.
+Este script oferece uma solução automatizada para configurar rapidamente o ambiente necessário para o `PDFTools`, incluindo a instalação das dependências do sistema, a configuração do Apache e a obtenção de um certificado `SSL` válido para o seu domínio.
 
 ## 🛠️ Pré-Requisitos
 
