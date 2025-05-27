@@ -1,6 +1,6 @@
 ## ✨ Bem-vindo à Wiki do PDFTools!
 
-**PDFTools** é uma aplicação web desenvolvida para facilitar e agilizar a manipulação de arquivos PDF. Com uma interface intuitiva e recursos robustos, o sistema permite:
+**PDFTools** é uma aplicação web desenvolvida para facilitar e agilizar a manipulação de arquivos `PDF`. Com uma interface intuitiva e recursos robustos, o sistema permite:
 
 - Juntar, dividir, proteger e desbloquear PDFs.
 
