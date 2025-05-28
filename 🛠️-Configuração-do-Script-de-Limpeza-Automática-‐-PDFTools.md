@@ -1,5 +1,3 @@
-# 🗑️ Limpeza Automática de Arquivos - PDFTools
-
 O script `limpar_arquivos.py` tem a função de remover arquivos antigos das pastas `uploads` e `results` para evitar acúmulo de dados temporários.
 
 ## 🔐 Dar Permissão ao Script
@@ -16,7 +14,7 @@ chmod +x /var/www/PDFTools/limpar_arquivos.py
 chmod 700 /var/www/PDFTools/limpar_arquivos.py
 ```
 
-## ⏳ Configurar Execução Automática `(Cron)`
+## ⏳ Configurar Execução Automática (Cron)
 
 **Para rodar o script automaticamente a cada 10 minutos, siga os passos:**
 
@@ -44,4 +42,4 @@ python3 /var/www/PDFTools/limpar_arquivos.py
 
 ## 📜 Resumo do Script
 
-✔ Remove arquivos antigos das pastas `uploads` e `results`. ✔ Evita acúmulo de arquivos temporários, melhorando a organização do servidor. ✔ Executa automaticamente a cada 10 minutos via Cron.
+✔ Remove arquivos antigos das pastas `uploads` e `results`. ✔ Evita acúmulo de arquivos temporários, melhorando a organização do servidor. ✔ Executa automaticamente a cada 10 minutos via `Cron`.
