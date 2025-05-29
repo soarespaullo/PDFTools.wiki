@@ -37,7 +37,7 @@ sudo crontab -e
 **Antes de configurar o cron, teste a execução manual para verificar se está funcionando corretamente:**
 
 ```bash
-python3 /var/www/PDFTools/limpar_arquivos.py
+sudo python3 /var/www/PDFTools/limpar_arquivos.py
 ```
 
 ## 📜 Resumo do Script
