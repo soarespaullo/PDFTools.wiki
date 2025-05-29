@@ -5,13 +5,13 @@ O script `limpar_arquivos.py` tem a função de remover arquivos antigos das pas
 **Antes de rodar automaticamente, conceda permissão de execução:**
 
 ```bash
-chmod +x /var/www/PDFTools/limpar_arquivos.py
+sudo chmod +x /var/www/PDFTools/limpar_arquivos.py
 ```
 
 **Se quiser restringir o acesso apenas ao usuário dono do arquivo:**
 
 ```bash
-chmod 700 /var/www/PDFTools/limpar_arquivos.py
+sudo chmod 700 /var/www/PDFTools/limpar_arquivos.py
 ```
 
 ## ⏳ Configurar Execução Automática (Cron)
